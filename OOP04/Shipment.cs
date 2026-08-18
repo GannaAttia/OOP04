@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class Shipment
+    internal abstract class Shipment
     {
         private string trackingCode;
         private String description;
@@ -178,20 +178,20 @@ namespace OOP04
         #region Convert EstimatedCost to a virtual 
         //EstimatedCost : Convert to a virtual property so each derived class can calculate its own cost.
 
-        public virtual decimal EstimatedCost => (decimal)(DeliveryFee + (Weight * 5));
+        //public virtual decimal EstimatedCost => (decimal)(DeliveryFee + (Weight * 5));
         #endregion
 
         #region Convert PrintShipment Method to a virtual 
 
-        public virtual void PrintShipment()
-        {
-            Console.WriteLine("Standard Shipment\n");
-            Console.WriteLine($"Tracking Code  : {TrackingCode}");
-            Console.WriteLine($"Description    : {Description}");
-            Console.WriteLine($"Weight         : {Weight} KG");
-            Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP");
-            Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
-        }
+        //public virtual void PrintShipment()
+        //{
+        //    Console.WriteLine("Standard Shipment\n");
+        //    Console.WriteLine($"Tracking Code  : {TrackingCode}");
+        //    Console.WriteLine($"Description    : {Description}");
+        //    Console.WriteLine($"Weight         : {Weight} KG");
+        //    Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP");
+        //    Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
+        //}
         #endregion
 
         #region Weight Update Method
@@ -208,6 +208,22 @@ namespace OOP04
 
         #region 2-Constructor Chaining
 
+
+
+
+        #endregion
+
+        #region Assignment 04
+        #region Create Abstract Members
+        #region Abstract Property
+
+        public abstract decimal EstimatedCost { get; }
+
+        #endregion
+        # region Abstract Method
+        public abstract void PrintShipment();
+        #endregion
+        #endregion
         #endregion
     }
 }

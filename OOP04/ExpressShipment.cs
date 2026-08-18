@@ -25,7 +25,7 @@ namespace OOP04
 
         public override decimal EstimatedCost
         {
-            get { return base.EstimatedCost + ExtraFee; }
+            get { return (decimal)(DeliveryFee + (Weight * 5)) + ExtraFee; }
         }
 
         public ExpressShipment(string trackingCode, string description, double weight, double deliveryFee, DeliveryAddress destination, decimal extraFee)
@@ -36,7 +36,12 @@ namespace OOP04
 
         public override void PrintShipment()
         {
-            base.PrintShipment();
+            Console.WriteLine("Standard Shipment\n");
+            Console.WriteLine($"Tracking Code  : {TrackingCode}");
+            Console.WriteLine($"Description    : {Description}");
+            Console.WriteLine($"Weight         : {Weight} KG");
+            Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP");
+            Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
             Console.WriteLine($"Extra Fee: {ExtraFee:C}");
         }
 

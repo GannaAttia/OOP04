@@ -18,7 +18,12 @@ namespace OOP04
 
         public override void PrintShipment()
         {
-            base.PrintShipment();
+            Console.WriteLine("Standard Shipment\n");
+            Console.WriteLine($"Tracking Code  : {TrackingCode}");
+            Console.WriteLine($"Description    : {Description}");
+            Console.WriteLine($"Weight         : {Weight} KG");
+            Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP");
+            Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
         }
         public override decimal EstimatedCost => (decimal)(DeliveryFee + (Weight * 5));
         #endregion 
