@@ -44,7 +44,11 @@
             // contract or capability that can be implemented by different, possibly unrelated classes.
             #endregion
 
-            #region C)What is the difference between an Abstract Class and an Interface?
+            #region C)Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
+            /*
+             A class cannot inherit from multiple abstract classes.
+             A class can implement multiple interfaces.
+            */
 
             #endregion
 
