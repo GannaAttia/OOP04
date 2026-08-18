@@ -51,5 +51,11 @@ namespace OOP04
         public string GetTrackingStatus()
             => $"Shipment Tracking Code: {TrackingCode} is out for Delivery.";
         #endregion
+        #region Implement IInsurable
+        public decimal CalculateInsurence()
+        {
+            return EstimatedCost * 0.08m;
+        }
+        #endregion
     }
 }

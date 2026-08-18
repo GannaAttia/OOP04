@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class StandardShipment : Shipment , ITrackable
+    internal class StandardShipment : Shipment , ITrackable , IInsurable
     {
         #region StandardShipment
 
@@ -30,6 +30,12 @@ namespace OOP04
         #region Implement ITrackable
         public string GetTrackingStatus()  
         => $"Shipment Tracking Code: {TrackingCode} is in Ready.";
+        #endregion
+        #region Implement IInsurable
+        public decimal CalculateInsurence()
+        {
+            return EstimatedCost * 0.05m; 
+        }
         #endregion
     }
 }
