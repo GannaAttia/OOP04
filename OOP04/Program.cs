@@ -28,19 +28,20 @@
 
             #region A)What is the difference between an Abstract Class and an Interface?
             //Abstract Class:
-                //Can contain abstract methods and implemented methods , Can have instance variables/state
-                //Can have a constructor
-                //A class can usually inherit from only one abstract/base class
-                //Used when classes share a common identity/base behavior
+            //Can contain abstract methods and implemented methods , Can have instance variables/state
+            //Can have a constructor
+            //A class can usually inherit from only one abstract/base class
+            //Used when classes share a common identity/base behavior
             //Interfaces:
-                //Mainly defines methods that implementing classes must provide
-                //Usually doesn't represent object state
-                //Doesn't have a normal constructor
-                //Used when unrelated classes share a common capability/contract
+            //Mainly defines methods that implementing classes must provide
+            //Usually doesn't represent object state
+            //Doesn't have a normal constructor
+            //Used when unrelated classes share a common capability/contract
             #endregion
 
-            #region B)What is the difference between an Abstract Class and an Interface?
-
+            #region B)When would you choose an Interface instead of an Abstract Class?
+            // choose an Interface instead of an Abstract Class when you want to define a common
+            // contract or capability that can be implemented by different, possibly unrelated classes.
             #endregion
 
             #region C)What is the difference between an Abstract Class and an Interface?
