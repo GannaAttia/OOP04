@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class ExpressShipment : Shipment
+    internal class ExpressShipment : Shipment ,ITrackable
     {
         #region ExpressShipment
         private decimal extraFee;
@@ -45,6 +45,11 @@ namespace OOP04
             Console.WriteLine($"Extra Fee: {ExtraFee:C}");
         }
 
+        #endregion
+        #region Implement ITrackable
+
+        public string GetTrackingStatus()
+            => $"Shipment Tracking Code: {TrackingCode} is out for Delivery.";
         #endregion
     }
 }

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class StandardShipment : Shipment
+    internal class StandardShipment : Shipment , ITrackable
     {
         #region StandardShipment
 
@@ -26,6 +26,10 @@ namespace OOP04
             Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
         }
         public override decimal EstimatedCost => (decimal)(DeliveryFee + (Weight * 5));
-        #endregion 
+        #endregion
+        #region Implement ITrackable
+        public string GetTrackingStatus()  
+        => $"Shipment Tracking Code: {TrackingCode} is in Ready.";
+        #endregion
     }
 }

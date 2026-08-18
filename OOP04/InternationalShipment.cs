@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class InternationalShipment : Shipment
+    internal class InternationalShipment : Shipment , ITrackable
     {
         #region InternationalShipment
         private string destinationCountry = default!;
@@ -50,7 +50,10 @@ namespace OOP04
 
         #endregion
 
-
+        #region Implement ITrackable
+        public string GetTrackingStatus()
+            => $"Shipment Tracking Code: {TrackingCode} has been Delivered.\r\n";
+        #endregion
 
         public override void PrintShipment()
         {
