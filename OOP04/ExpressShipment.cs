@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class ExpressShipment : Shipment ,ITrackable
+    internal class ExpressShipment : Shipment ,ITrackable ,IInsurable
     {
         #region ExpressShipment
         private decimal extraFee;

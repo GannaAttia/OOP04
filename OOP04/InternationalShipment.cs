@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal class InternationalShipment : Shipment , ITrackable
+    internal class InternationalShipment : Shipment , ITrackable ,IInsurable
     {
         #region InternationalShipment
         private string destinationCountry = default!;

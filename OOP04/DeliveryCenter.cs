@@ -109,7 +109,7 @@ namespace OOP04
         public void PrintAllShipments()
         {
             Console.WriteLine("========================================");
-            Console.WriteLine("Delivery Center");
+            Console.WriteLine($"Delivery Center {CenterName}");
             Console.WriteLine("========================================\n");
 
             if (Driver != null)

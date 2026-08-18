@@ -8,8 +8,8 @@ namespace OOP04
 {
     internal abstract class Shipment
     {
-        private string trackingCode;
-        private String description;
+        private string trackingCode = default!;
+        private String description = default!;
         private double weight;
         private double deliveryFee;
         private DeliveryAddress destination;
