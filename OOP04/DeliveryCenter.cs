@@ -147,8 +147,24 @@ namespace OOP04
         }
         #endregion
 
-        #region 
+        #region PrintInsurances
+        public void PrintInsurances()
+        {
+            Console.WriteLine("=================================");
+            Console.WriteLine("Insurence For All Shipments:");
+            Console.WriteLine("=================================");
+            foreach (var shipment in shipments)
+            {
+                if (shipment is IInsurable insurableShipment)
+                {
+                    Console.WriteLine($"Shipment Tracking Code: {shipment.TrackingCode} has an insurance cost of: {insurableShipment.CalculateInsurence():C}");
+                    Console.WriteLine("-------------------------------");
+                }
+            }
+        }
         #endregion
+
+
 
 
         #endregion
