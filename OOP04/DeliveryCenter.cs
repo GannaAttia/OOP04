@@ -135,9 +135,9 @@ namespace OOP04
             Console.WriteLine("=================================");
             Console.WriteLine("Tarcking Status For All Shipments:");
             Console.WriteLine("=================================");
-            for (int i = 0; i < shipments.Length; i++)
+            foreach (var shipment in shipments)
             {
-                if (shipments[i] != null && shipments[i] is ITrackable trackableShipment)
+                if (shipment is ITrackable trackableShipment)
                 {
                     Console.WriteLine(trackableShipment.GetTrackingStatus());
                     Console.WriteLine("-------------------------------");
@@ -145,6 +145,9 @@ namespace OOP04
             }
 
         }
+        #endregion
+
+        #region 
         #endregion
 
 
