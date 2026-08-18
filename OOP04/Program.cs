@@ -5,11 +5,16 @@
         static void Main(string[] args)
         {
             #region Q1: Abstraction
-            // A)What is Abstraction in Object-Oriented Programming?
+
+            #region A)What is Abstraction in Object-Oriented Programming?
             // Abstraction focuses on simplifying complex systems by modeling classes based on the essential
             // properties and behaviors an object should have, while hiding unnecessary implementation details.
             // It allows developers to create abstract classes and interfaces that define a blueprint for derived classes,
             // enabling them to work with objects at a higher level of abstraction 
+            #endregion
+
+            
+
             #endregion
 
         }
