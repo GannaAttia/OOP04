@@ -202,9 +202,58 @@ namespace OOP04
             #endregion
 
             #region Calling static method
-            int t= Shipment.GetTotalShipmentsCreated();
-            Console.WriteLine($"Total Shipments Created :{t}");
+            //int t= Shipment.GetTotalShipmentsCreated();
+            //Console.WriteLine($"Total Shipments Created :{t}");
             #endregion
+
+            #endregion
+
+            #region Assignment05 /Main
+
+            DeliveryUtilities.PrintSeparator();
+            DeliveryUtilities.PrintSystemTitle();
+            DeliveryUtilities.PrintSeparator();
+
+            StandardShipment shipment1 = new StandardShipment("SH01", "Laptop", 10, 50, new DeliveryAddress("Cairo", "Tahrir", 10));
+            shipment1.Weight = 5;
+            StandardShipment shipment2 = new StandardShipment("SH02", "Mobile", 50, 100, new DeliveryAddress("Cairo", "Tahrir", 10));
+
+            Console.WriteLine("=== 1. Reference Assignment ===");
+            Shipment refShipment = shipment1;
+            Console.WriteLine($"Is refShipment exactly the same object as shipment1? {ReferenceEquals(shipment1, refShipment)} (Should be True)");
+
+            Console.WriteLine("\n=== 2. Shallow Copy ===");
+            Shipment shallowCopy = shipment1.ShallowCopy();
+            Console.WriteLine($"Are Shallow Copy and Original the same object? {ReferenceEquals(shipment1, shallowCopy)} (Should be False)");
+            Console.WriteLine($"Do they share the same DeliveryAddress object? {ReferenceEquals(shipment1.Destination, shallowCopy.Destination)} (Should be True)");
+
+            Console.WriteLine("\n=== 3. Deep Copy ===");
+            Shipment deepCopy = shipment1.DeepCopy();
+            Console.WriteLine($"Are Deep Copy and Original the same object? {ReferenceEquals(shipment1, deepCopy)} (Should be False)");
+            Console.WriteLine($"Do they share the same DeliveryAddress object? {ReferenceEquals(shipment1.Destination, deepCopy.Destination)} (Should be False)");
+
+            Console.WriteLine("\n=== 4. Static Counter ===");
+            Console.WriteLine($"Total Shipments Created: {Shipment.GetTotalShipmentsCreated()}");
+
+            Console.WriteLine("\n=== 5. Extension Methods ===");
+            Console.WriteLine("Standard Shipment Summary: " + shipment1.GetSummary());
+            Console.WriteLine($"Is Standard Shipment Delivered? {shipment1.IsDelivered()}");
+
+            Console.WriteLine("\n=== 6. Partial Class & Method ===");
+            Console.WriteLine("Updating Status for Shipment 2...");
+
+            shipment2.UpdateTrackingStatus("Out For Delivery");
+
+            Console.WriteLine("\nUpdating Status for Shipment 1 to Delivered...");
+            shipment1.UpdateTrackingStatus("Delivered");
+
+            Console.WriteLine($"Is Shipment 1 Delivered now? {shipment1.IsDelivered()} (Should be True)");
+
+            Console.WriteLine("\n");
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("All Checklist Items Demonstrated Successfully!");
+            DeliveryUtilities.PrintSeparator();
+
 
             #endregion
 
