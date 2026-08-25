@@ -254,6 +254,17 @@ namespace OOP04
             return (Shipment)this.MemberwiseClone();
         }
         #endregion
+
+        #region 3-Deep Copy
+        public Shipment DeepCopy()
+        {
+            Shipment cloneShipment = (Shipment)this.MemberwiseClone();
+            cloneShipment.Destination = new DeliveryAddress();
+            return cloneShipment;
+
+        }
+
+        #endregion
         #endregion
 
 

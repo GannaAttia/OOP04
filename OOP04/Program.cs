@@ -192,8 +192,13 @@ namespace OOP04
             #endregion
 
             #region Shallow Copy
+            //Shipment sh01 = new Shipment("sh01");
+            //Shipment sh02 = sh01.ShallowCopy();
+            #endregion
+
+            #region Deep Copy
             Shipment sh01 = new Shipment("sh01");
-            Shipment sh02 = sh01.ShallowCopy();
+            Shipment sh02 = sh01.DeepCopy();
             #endregion
             #endregion
 
