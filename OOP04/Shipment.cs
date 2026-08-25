@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    
+
     internal abstract class Shipment
     {
         private string trackingCode = default!;
@@ -132,6 +132,13 @@ namespace OOP04
         #endregion
 
 
+        #region 5-Static Constractor
+        static Shipment()
+        {
+            TotalShipmentsCreated++;
+            Console.WriteLine("Shipment System Initialized ");
+        }
+        #endregion
 
         #region Q6: Add constructor overloading to Shipment:
         // a) The first constructor receives only trackingCode.
@@ -272,6 +279,8 @@ namespace OOP04
         #endregion
 
         
+
+
         #endregion
 
 
