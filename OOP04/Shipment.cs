@@ -244,10 +244,16 @@ namespace OOP04
         //}
         #endregion
 
-        
+
 
         #endregion
 
+        #region 2-Shallow Copy
+        public Shipment ShallowCopy()
+        {
+            return (Shipment)this.MemberwiseClone();
+        }
+        #endregion
         #endregion
 
 
