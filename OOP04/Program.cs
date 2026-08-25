@@ -1,4 +1,10 @@
-﻿namespace OOP04
+﻿using System;
+using System.Reflection.Emit;
+using System.Runtime.InteropServices;
+using System.Runtime.Intrinsics.X86;
+using System.Text;
+
+namespace OOP04
 {
     internal class Program
     {
@@ -30,6 +36,40 @@
 
             #endregion
 
+            #region Q2: Shallow Copy vs Deep Copy
+
+            #region a) What is a Shallow Copy?
+            //Shallow Copy creates anew obj on the heap , but only the top level data
+            //if the obj has value types those are fully dublicated 
+            // if cintains a ref types only the memory address are copied not obj itself
+
+            #endregion
+
+            #region b) What is a Deep Copy?
+            // Deep Copy creates a completelty independent duplicate 
+            // of the original obj and all Ref Types 
+
+            #endregion
+
+            #region c) What happens to reference-type members when a Shallow Copy is created?
+            // Remain Shared , the new copy only gets only a copy of the address poinying to the inner obj
+            // this means both the original obj & Shallow copy point to same nested obj
+            // so the original obj is also affected  
+            #endregion
+
+            #region d) What happens to reference-type members when a Deep Copy is created?
+            // is fully dublicated , Deep Copy build a new instance of the nested obj 
+            // so modifying one has zero impact on the other 
+            #endregion
+
+            #region e) Give one situation where Deep Copy would be safer than Shallow Copy.
+            // building a system that creates new user accounts based on a "Default User Profile" template.This master template object contains basic info, plus a reference-type property like a List<string> called AccessRoles(which defaults to "Guest" and "Basic").
+            //If you use a Shallow Copy to create a new user from this template, the new user gets their own top-level object, but their AccessRoles list points to the exact same list in memory as the master template
+            //Here is where the danger lies:
+            //If you decide to upgrade this specific new user and add "Admin" to their AccessRoles list, you are actually modifying the shared list. Without realizing it, you have just poisoned your master template.From that moment on, every single new user created from the template will accidentally be granted "Admin" access!
+            //A Deep Copy is required here. It ensures that when the master template is cloned, a brand-new, independent AccessRoles list is generated for the new user.Upgrading their permissions will only affect them, leaving the master template perfectly safe and untouched.
+            #endregion
+            #endregion
 
 
 
