@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace OOP04
 {
 
-    internal abstract class Shipment
+    internal abstract partial class Shipment
     {
         private string trackingCode = default!;
         private String description = default!;
@@ -285,7 +285,12 @@ namespace OOP04
         }
         #endregion
 
-
+        #region 10-Partial Method 
+        partial void OnTrackingStatusChanged(string newStatus)
+        {
+            Console.WriteLine($"Tracking Status Changed to :{newStatus}");
+        }
+        #endregion
         #endregion
 
 
