@@ -114,6 +114,58 @@ namespace OOP04
 
             #endregion
 
+            #region Q4: Extension Methods
+
+            #region a) What is an Extension Method?
+            //It is a special kind of static method that allows
+            //you to "add" new methods to existing types without
+            //modifying the original source code,
+            //creating a derived class, or recompiling
+            //the original type.
+            #endregion
+
+            #region b) What keyword must be used in the first parameter of an extension method?
+            //The this keyword. The first parameter dictates
+            //which type the method extends, and placing this
+            //right before the type tells the compiler it is an extension method.
+            #endregion
+
+            #region c) Where must an extension method be declared?
+            //It must be declared inside a top-level, non-generic static class.
+            //The extension method itself must also be explicitly marked as static.
+            #endregion
+
+            #region d) Can an extension method access private members of the class it extends?
+            //No. Despite looking like an instance method when called,
+            //an extension method is still just a standard static method
+            //living completely outside the target class. It behaves like external code,
+            //meaning it can only access the public (or internal, if in the same assembly)
+            //members of the class it is extending.
+            #endregion
+
+
+            #endregion
+
+            #region Q5: Partial Classes and Partial Methods
+
+            #region a) What is a Partial Class?
+            #endregion
+
+            #region b) Why would a developer split one class into multiple files?
+
+
+            #endregion
+
+            #region c) What is a Partial Method?
+
+            #endregion
+
+            #region d) What happens if a declared partial method has no implementation?
+            #endregion
+
+
+            #endregion
+
 
             #endregion
 
