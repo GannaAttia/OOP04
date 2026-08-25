@@ -1,4 +1,6 @@
 ﻿using System;
+using System.ComponentModel.Design;
+using System.IO;
 using System.Reflection.Emit;
 using System.Runtime.InteropServices;
 using System.Runtime.Intrinsics.X86;
@@ -149,18 +151,33 @@ namespace OOP04
             #region Q5: Partial Classes and Partial Methods
 
             #region a) What is a Partial Class?
+            //A partial class allows the definition of a single class, struct, or interface to be split
+            //across multiple .cs files using the partial keyword.
+            //To the C# compiler, it makes no difference; during compilation,
+            //all the separate files are seamlessly
+            //merged into one single, unified class.
             #endregion
 
             #region b) Why would a developer split one class into multiple files?
-
-
+            //Protecting against Auto - Generated Code(The main reason): Frameworks like Windows Forms,
+            //and Entity Framework use visual designers that automatically generate C# code. If a tool writes to
+            //a file, any custom code you put in that same file would be overwritten the
+            //next time the tool regenerates it. Partial classes solve this by putting the
+            //auto-generated code in one file and your custom logic in another.
+            //Team Collaboration: In scenarios where a class is exceptionally large, splitting it allows multiple developers to work on different parts of the same class simultaneously without causing merge conflicts in source control.
             #endregion
 
             #region c) What is a Partial Method?
-
+            //A partial method is a method declared within a partial
+            //class that has its signature in one file, while its actual
+            //implementation (the code block) is optionally provided in another file.
             #endregion
 
             #region d) What happens if a declared partial method has no implementation?
+            //the C# compiler handles it beautifully:
+            //it completely removes the method signature and
+            //completely erases every call to that method
+            //throughout your entire program.
             #endregion
 
 
