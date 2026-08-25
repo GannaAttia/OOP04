@@ -71,6 +71,48 @@ namespace OOP04
             #endregion
             #endregion
 
+            #region Q3:Static Members
+
+            #region a) What is a static field, and how is it different from an instance field?
+            // Static Field belongs to calss itself , not to any specific obj
+            // there is only shared copy of a static field in memory 
+            // if any part of code changes a static field everything else interacting 
+            // with that class sees the updated value
+
+            // Instance Field belongs to specific obj . each time 
+            // instantiate a class ussing the new , new independent copy of instance 
+            // created i memory 
+            // changing the field on one obj has zero effect on others
+            #endregion
+
+            #region b) What is a static method? Can a static method directly access instance members?
+            // A Method belongs to  class itself rather than an instance
+            // Can call direct from the class Name without needing to create
+            // an obj  first
+
+            // No, A static Method doesn't have "this" ref because it isn't tied 
+            // to any specific obj.
+            #endregion
+
+
+            #region c) What is a static constructor, and when is it executed?
+            // is a speacial paramerterless costructor used to intialize static 
+            // fields or perform setup tasks that only need to happen once per app 
+            // lifecycle , can call it manually , and can not take parameters 
+
+            //it is trigered automatically by CLR , it runs once and before any constructors 
+            #endregion
+
+            #region d) What is a static class? Can you create an object from a static class?
+            // Class declared with "Static" act as a container & strictly forced by the compiler 
+            // to only contain static members
+            // 
+            //No , Cannot create an obj using "new" , because all of its members belong 
+            // to the class level itself
+            #endregion
+
+
+            #endregion
 
 
             #endregion
