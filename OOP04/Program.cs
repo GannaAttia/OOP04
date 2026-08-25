@@ -184,6 +184,12 @@ namespace OOP04
             #endregion
 
 
+            #region Shipment shipment2 = shipment1;
+            Shipment sh01 = new Shipment("sh01");
+            Shipment sh02 = sh01;
+           
+
+            #endregion
             #endregion
 
             #region 6-Main

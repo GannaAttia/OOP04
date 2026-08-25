@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP04
 {
-    internal abstract class Shipment
+    internal  class Shipment
     {
         private string trackingCode = default!;
         private String description = default!;
@@ -217,13 +217,39 @@ namespace OOP04
         #region Create Abstract Members
         #region Abstract Property
 
-        public abstract decimal EstimatedCost { get; }
+        //public abstract decimal EstimatedCost { get; }
+
+        //#endregion
+        //# region Abstract Method
+        //public abstract void PrintShipment();
+        #endregion
+        #endregion
+        #endregion
+
+        #region Assignment05
+
+        #region 1-Object Copying
+
+        #region create method: Shipment CopyShipment().
+        //The method should create a copy of the current shipment.
+        // مينفعش اعمل كلمة new مع كلاس abstract ولما بشيلها الكود  بيضرب ايرور ف اماكن كتير 
+        public Shipment CopyShipment()
+        {
+            return (Shipment)this.MemberwiseClone();
+        }
+
+        //public Shipment CopyShipment()
+        //{
+        //    return new Shipment();
+        //}
+        #endregion
+
+        
 
         #endregion
-        # region Abstract Method
-        public abstract void PrintShipment();
+
         #endregion
-        #endregion
-        #endregion
+
+
     }
 }
