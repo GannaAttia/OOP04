@@ -278,7 +278,12 @@ namespace OOP04
 
         #endregion
 
-        
+        #region 6-Static Method 
+        public static int GetTotalShipmentsCreated()
+        {
+            return TotalShipmentsCreated;
+        }
+        #endregion
 
 
         #endregion

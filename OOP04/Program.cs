@@ -201,6 +201,10 @@ namespace OOP04
             //Shipment sh02 = sh01.DeepCopy();
             #endregion
 
+            #region Calling static method
+            int t= Shipment.GetTotalShipmentsCreated();
+            Console.WriteLine($"Total Shipments Created :{t}");
+            #endregion
 
             #endregion
 
