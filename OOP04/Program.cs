@@ -4,53 +4,32 @@
     {
         static void Main(string[] args)
         {
-            #region Q1: Abstraction
+            #region Part 01 — Theoretical Questions
+            #region Q1: Object Copying
 
-            #region A)What is Abstraction in Object-Oriented Programming?
-            // Abstraction focuses on simplifying complex systems by modeling classes based on the essential
-            // properties and behaviors an object should have, while hiding unnecessary implementation details.
-            // It allows developers to create abstract classes and interfaces that define a blueprint for derived classes,
-            // enabling them to work with objects at a higher level of abstraction 
+            #region a) What happens when you assign one object variable to another object variable?
+            // you are not creating new copy of obj itself
+            // you copy the ref that points to the obj on the heap 
+            // because both variables now hold the same address 
             #endregion
 
-            #region B)Why is abstraction considered one of the four pillars of OOP?
-            //Because OOP is about modeling real - world objects while keeping their complexity manageable.
-            //Abstraction allows you to:
-            //Hide complexity → users don't need to understand internal implementation.
-            //Focus on essential behavior → expose only what is necessary.
-            //Reduce coupling → code using the object doesn't depend heavily on its internal implementation.
-            //Make systems easier to maintain → you can change the internal implementation without changing how other code uses the object.
-            #endregion
+            #region b) Does assigning one object to another create a new object? Explain.
+            // No, a new obj is created in memory when i write new person for example 
+            // but u just copy the ref which means u just copy the first address to the second 
+
 
             #endregion
 
-            #region Q2:Abstract Classes vs. Interfaces
-
-            #region A)What is the difference between an Abstract Class and an Interface?
-            //Abstract Class:
-            //Can contain abstract methods and implemented methods , Can have instance variables/state
-            //Can have a constructor
-            //A class can usually inherit from only one abstract/base class
-            //Used when classes share a common identity/base behavior
-            //Interfaces:
-            //Mainly defines methods that implementing classes must provide
-            //Usually doesn't represent object state
-            //Doesn't have a normal constructor
-            //Used when unrelated classes share a common capability/contract
-            #endregion
-
-            #region B)When would you choose an Interface instead of an Abstract Class?
-            // choose an Interface instead of an Abstract Class when you want to define a common
-            // contract or capability that can be implemented by different, possibly unrelated classes.
-            #endregion
-
-            #region C)Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
-            /*
-             A class cannot inherit from multiple abstract classes.
-             A class can implement multiple interfaces.
-            */
+            #region c) What is the difference between copying an object and copying its reference?
+            //1-Copting an obj: new address allocated on heap , modifying the copy doesn't 
+            // affect the orginal ,use .Clone() or MemberWiseClone() or manually copy prop
+            //2-Copying a Ref: No new allocated address on the heap
+            //Modifying one change the other 
 
             #endregion
+
+            #endregion
+
 
 
 
